@@ -61,7 +61,7 @@ Streamlit Web UI
 ## Setup Instructions
 
 ### 1. Clone the repository
-https://github.com/kumarc101203/endee
+https://github.com/VanithaLakshminN/endee.git
 cd endee/examples/knowledge_rag
 
 
